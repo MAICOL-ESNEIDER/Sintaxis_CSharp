@@ -1,0 +1,14 @@
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\bin\Debug\net10.0\Ejercicio1.exe
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\bin\Debug\net10.0\Ejercicio1.deps.json
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\bin\Debug\net10.0\Ejercicio1.runtimeconfig.json
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\bin\Debug\net10.0\Ejercicio1.dll
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\bin\Debug\net10.0\Ejercicio1.pdb
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfoInputs.cache
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.AssemblyInfo.cs
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.csproj.CoreCompileInputs.cache
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.dll
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\refint\Ejercicio1.dll
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.pdb
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\Ejercicio1.genruntimeconfig.cache
+C:\Users\kingo\OneDrive\Desktop\Sintaxis_CSharp\Ejercicio1\obj\Debug\net10.0\ref\Ejercicio1.dll
